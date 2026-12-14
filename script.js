@@ -46,7 +46,7 @@ function renderStep() {
     if (currentStep === "call-grt") {
         formContent.innerHTML = `
             <p class="text-gray-700 mb-4">${step.description}</p>
-            <a href="https://forms.grt.ca/MobilityPLUS-Application-LTC-and-ACE-teachers" target="_blank">
+            <a href="https://forms.regionofwaterloo.ca/GRT/MobilityPLUS-Application-LTC-and-ACE-teachers" target="_blank">
                 <button class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600 w-full">
                     Start Application
                 </button>
